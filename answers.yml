@@ -1,0 +1,10 @@
+# Fill in each answer, save, push. Allowed values are in the comments.
+gateway_is_private:        # yes | no
+gateway_replied:           # yes | no
+home:
+  wifi_box:                # switch | router | both
+  office_switch:           # switch | router | both
+cases:
+  case-1:                  # inside | road-out
+  case-2:                  # inside | road-out
+  case-3:                  # inside | road-out | none
